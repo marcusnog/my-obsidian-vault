@@ -1,0 +1,30 @@
+{
+  "mcpTransport": {
+    "bearerToken": "O2_ZJAJ_r-CxtSjOs-i_f9TKiIgjAIbRJT0cA5PSJgw"
+  },
+  "semanticSearch": {
+    "provider": "auto",
+    "indexingMode": "live",
+    "unloadModelWhenIdle": false
+  },
+  "commandPermissions": {
+    "enabled": true,
+    "allowlist": []
+  },
+  "toolLoading": {
+    "profile": "all",
+    "counters": {
+      "get_server_info": 3,
+      "list_vault_files": 3,
+      "create_vault_file": 5,
+      "get_vault_file": 8,
+      "search_vault_simple": 7,
+      "patch_vault_file": 3,
+      "search_vault_smart": 2,
+      "list_tags": 1,
+      "create_vault_directory": 2,
+      "append_to_vault_file": 6
+    },
+    "promoted": []
+  }
+}
